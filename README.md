@@ -6,4 +6,4 @@
 
 # Current projects
 
-- **Ciao** Building an iOS/Phoenix app for speaking with friends in foreign languages
+- **[Ciao](https://ciao-production.up.railway.app/)** Building an iOS/Phoenix app for speaking with friends in foreign languages
